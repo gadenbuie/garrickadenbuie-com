@@ -1,0 +1,39 @@
+---
+title: "📊 gentle-ggplot2"
+description: "A gentle guide to the grammar of graphics with ggplot2"
+summary: "Slides and companion script for a gentle introduction to the grammar of graphics with ggplot2."
+date: '2018-11-02'
+slug: gentle-ggplot2
+image: gentle-ggplot2.png
+categories:
+  - Project
+tags:
+  - ggplot2
+  - Data Visualization
+  - R
+  - Slides
+  - Teaching
+links:
+- icon: book
+  name: Slides
+  url: https://gadenbuie.github.io/gentle-ggplot2/
+- icon: github
+  name: Source
+  url: https://github.com/gadenbuie/gentle-ggplot2
+---
+
+An updated version of the talk originally given at the Tampa R Users Group, these slides walk through the grammar of graphics with **ggplot2** using the **gapminder** dataset. A companion script makes it easy to follow along or review each plot later.
+
+The materials were also presented at the ASA USF Student Chapter *Data Analysis with R* workshop.
+
+## Follow along
+
+Install the two packages used in the examples:
+
+```r
+install.packages(c("tidyverse", "gapminder"))
+```
+
+Then use [`0-companion-script.R`](https://github.com/gadenbuie/gentle-ggplot2/blob/main/0-companion-script.R) to work through the plots at your own pace.
+
+The text and images are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the code under the [MIT license](https://choosealicense.com/licenses/mit/).
