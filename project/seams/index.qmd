@@ -1,5 +1,5 @@
 ---
-title: "seams"
+title: "🪡 seams"
 description: "A documentation framework for coding agents and the humans steering them"
 summary: "Conventions and agent skills for keeping project decisions, plans, and code aligned when building software with coding agents."
 date: '2026-12-01'
