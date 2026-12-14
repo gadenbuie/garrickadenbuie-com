@@ -1,5 +1,5 @@
 ---
-title: "🧩 Pi Extensions"
+title: "Pi Extensions"
 description: "Small extensions for the pi coding agent"
 summary: "Add-ons for the pi coding agent: clear sessions, hand off work, and tune prompt-cache warming."
 date: '2026-10-01'

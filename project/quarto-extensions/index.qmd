@@ -1,5 +1,5 @@
 ---
-title: "🧩 Quarto Extensions"
+title: "Quarto Extensions"
 description: "Small add-ons for Quarto documents, websites, and slides"
 summary: "A collection of extensions for Quarto: content partials, auto dark mode, accordion panels, base64 embedding, Bluesky comments, and Tachyons CSS."
 date: '2024-07-24'

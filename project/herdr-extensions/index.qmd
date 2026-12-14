@@ -1,5 +1,5 @@
 ---
-title: "🧩 Herdr Extensions"
+title: "Herdr Extensions"
 description: "Plugins and mods for the Herdr desktop app"
 summary: "A small collection of plugins and mods that integrate Positron, Roborev, Plannotator, and Kata into Herdr."
 date: '2026-10-06'
