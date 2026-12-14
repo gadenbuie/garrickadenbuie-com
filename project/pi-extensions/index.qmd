@@ -1,0 +1,24 @@
+---
+title: "🧩 Pi Extensions"
+description: "Small extensions for the pi coding agent"
+summary: "Add-ons for the pi coding agent: clear sessions, hand off work, and tune prompt-cache warming."
+date: '2026-10-01'
+slug: pi-extensions
+image: pi-extensions.png
+categories:
+  - Project
+tags:
+  - pi
+  - Coding Agents
+  - Extensions
+  - CLI
+  - TypeScript
+---
+
+A collection of extensions for the [pi](https://github.com/earendil-works/pi) coding agent.
+
+- **`pi-clear`** — Adds `/clear` to start a fresh session without losing your current model and thinking level, unlike pi's built-in `/new`. Install with `pi install npm:@grrrck/pi-clear`. [Source](https://github.com/gadenbuie/pi-clear)
+- **`pi-hand-off`** — Adds `/hand-off` and `/hand-off-relay` to write a hand-off prompt from the current conversation and continue in a fresh session or with a different model, either for review or as a bounded autonomous relay. Install with `pi install npm:@grrrck/pi-hand-off`. [Source](https://github.com/gadenbuie/pi-hand-off)
+- **`pi-cache-warm-decay`** — Replaces pi's flat 15% idle continuation probability for prompt-cache warming with a configurable, telemetry-calibrated model that accounts for tracked background work and session engagement. Install from GitHub with `pi install git:github.com/gadenbuie/pi-cache-warm-decay`. [Source](https://github.com/gadenbuie/pi-cache-warm-decay)
+
+For `pi-cache-warm-decay`, pi's `cacheWarming` setting must be `"idle"` for idle refreshes to happen.
