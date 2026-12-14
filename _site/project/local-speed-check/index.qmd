@@ -1,0 +1,37 @@
+---
+title: "⚡ Local LLM Speed Check"
+description: "Benchmark token generation for OpenAI-compatible local models"
+summary: "A browser-based benchmark for measuring token generation speed and latency from local LLM servers."
+date: '2026-08-21'
+slug: local-speed-check
+image: local-speed-check.png
+categories:
+  - Project
+tags:
+  - LLM
+  - Benchmark
+  - Local AI
+  - TypeScript
+  - Vite
+  - Browser
+links:
+- icon: box-arrow-up-right
+  name: Live App
+  url: https://pkg.garrickadenbuie.com/local-speed-check/
+- icon: github
+  name: Source
+  url: https://github.com/gadenbuie/local-speed-check
+---
+
+A browser-based benchmark for local LLM servers with OpenAI-compatible APIs — Ollama, LM Studio, vLLM, llama.cpp, and others. Watch tokens stream in real time with a live speed gauge, progress bar, and metrics including time to first token, generation speed, throughput, inter-token latency, and prompt and completion token counts.
+
+It supports reasoning models with separate reasoning and response metrics, prompt-size presets, saved test history, cancelling mid-generation while keeping partial data, dark mode, and a live token generation chart. All data stays in your browser.
+
+## Quick start
+
+```bash
+npm install
+npm run dev
+```
+
+Then open <http://localhost:5173>. The dev server includes a CORS proxy so the app can connect to local LLM servers without extra CORS configuration. The hosted version is also available as a static site.

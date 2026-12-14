@@ -1,0 +1,45 @@
+---
+title: "📝 lorem"
+description: "Generate Lorem Ipsum Text"
+summary: "Quickly generate lorem ipsum placeholder text in R, R Markdown, and RStudio."
+date: '2019-10-06'
+slug: lorem
+image: lorem.png
+categories:
+  - Project
+tags:
+  - R Package
+  - RStudio
+  - Addin
+  - Lorem Ipsum
+  - R Markdown
+links:
+- icon: book
+  name: Docs
+  url: https://pkg.garrickadenbuie.com/lorem/
+- icon: braces-asterisk
+  name: CRAN
+  url: https://cran.r-project.org/package=lorem
+- icon: robot
+  name: r-universe
+  url: https://gadenbuie.r-universe.dev/ui#package:lorem
+- icon: github
+  name: Source
+  url: https://github.com/gadenbuie/lorem
+---
+
+`lorem` quickly generates lorem ipsum placeholder text with `lorem::ipsum()`, works inline in R Markdown, and includes an RStudio add-in for inserting placeholder text into the current document.
+
+```r
+install.packages("lorem")
+
+lorem::ipsum(paragraphs = 2)
+```
+
+In R Markdown, use it in an inline chunk:
+
+```markdown
+`r lorem::ipsum(paragraphs = 2)`
+```
+
+The RStudio add-in lets you choose the number of paragraphs and sentences before inserting the text.

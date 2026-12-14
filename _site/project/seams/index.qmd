@@ -1,0 +1,35 @@
+---
+title: "🪡 seams"
+description: "A documentation framework for coding agents and the humans steering them"
+summary: "Conventions and agent skills for keeping project decisions, plans, and code aligned when building software with coding agents."
+date: '2026-12-01'
+slug: seams
+image: seams.png
+categories:
+  - Project
+tags:
+  - Coding Agents
+  - Agent Skills
+  - Documentation
+  - CLI
+  - Workflow
+links:
+- icon: book
+  name: Docs
+  url: https://pkg.garrickadenbuie.com/seams/
+- icon: github
+  name: Source
+  url: https://github.com/gadenbuie/seams
+---
+
+`seams` is a set of conventions and agent skills for building software with coding agents. It gives each kind of project information a home — accepted vision and rules as **canon**, design overviews and proposals as **memory**, and code, tests, and the running system as **reality** — so you and your agents can see what should guide the work and what is merely evidence.
+
+It isn't an application, agent harness, or work tracker. No service runs in the background, and no skill acts until invoked; you keep your preferred coding agent, tracker, and review tools.
+
+## Start a project
+
+```sh
+npx @grrrck/seams init
+```
+
+The command tells your agent to read the `seams-adopt` skill and walks through installing skills and adopting the conventions. The CLI is optional, and adoption covers either documentation and planning, the implementation workflow, or both. See the [guide](https://pkg.garrickadenbuie.com/seams/) for details.

@@ -1,0 +1,38 @@
+---
+title: "Quarto Extensions"
+description: "Small add-ons for Quarto documents, websites, and slides"
+summary: "A collection of extensions for Quarto: content partials, auto dark mode, accordion panels, base64 embedding, Bluesky comments, and Tachyons CSS."
+date: '2024-07-24'
+slug: quarto-extensions
+image: quarto-extensions.png
+categories:
+  - Project
+tags:
+  - Quarto
+  - Extensions
+  - Lua
+  - JavaScript
+  - CSS
+  - Web
+---
+
+A collection of small extensions for [Quarto](https://quarto.org) documents, websites, and slides. Each extension lives in its own repository and can be installed with `quarto add gadenbuie/<extension>`.
+
+| Extension | What it does | Links |
+|:---|:---|:---|
+| `quarto-partials` | Include partial content templates with mustache syntax using the `{{< partial >}}` shortcode. | [Docs](https://pkg.garrickadenbuie.com/quarto-partials/) · [Source](https://github.com/gadenbuie/quarto-partials) |
+| `quarto-auto-dark` | Apply automatic dark mode to webpages and slides based on the operating system preference. | [Docs](https://pkg.garrickadenbuie.com/quarto-auto-dark/) · [Source](https://github.com/gadenbuie/quarto-auto-dark) |
+| `quarto-panel-accordion` | Add Bootstrap accordion panels to Quarto websites using a `panel-accordion` block. | [Docs](https://pkg.garrickadenbuie.com/quarto-panel-accordion/) · [Source](https://github.com/gadenbuie/quarto-panel-accordion) |
+| `quarto-base64` | Base64-encode files and data URIs inline, useful for embedding assets in Shinylive apps. | [Docs](https://pkg.garrickadenbuie.com/quarto-base64/) · [Source](https://github.com/gadenbuie/quarto-base64) |
+| `quarto-bluesky-comments` | Add Bluesky-powered comment sections to Quarto websites. | [Docs](https://pkg.garrickadenbuie.com/quarto-bluesky-comments/) · [Source](https://github.com/gadenbuie/quarto-bluesky-comments) |
+| `quarto-tachyons` | Use [Tachyons](https://tachyons.io/) utility CSS classes in Quarto documents. | [Docs](https://pkg.garrickadenbuie.com/quarto-tachyons/) · [Source](https://github.com/gadenbuie/quarto-tachyons) |
+
+## Installation
+
+Install an extension into a project's `_extensions` directory with Quarto:
+
+```bash
+quarto add gadenbuie/quarto-partials
+```
+
+Then add filters or shortcodes to your document or `_quarto.yml` as described in each extension's documentation.

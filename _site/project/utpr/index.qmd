@@ -1,0 +1,42 @@
+---
+title: "utpr"
+description: "A command-line tool for pull request workflows, inspired by usethis"
+summary: "Bring the PR workflow of usethis::pr_*() to any terminal with a polished interactive CLI for Git and GitHub."
+date: '2026-02-25'
+slug: utpr
+image: utpr.gif
+categories:
+  - Project
+tags:
+  - CLI
+  - Go
+  - GitHub
+  - Pull Requests
+  - Git
+  - Workflow
+links:
+- icon: github
+  name: Source
+  url: https://github.com/gadenbuie/utpr
+- icon: download
+  name: Releases
+  url: https://github.com/gadenbuie/utpr/releases
+---
+
+`utpr` brings the pull request workflow of [`usethis::pr_*()`](https://usethis.r-lib.org/) to any terminal — no R required. It wraps `git` and the GitHub API to handle the full PR round-trip: `init`, `pause`/`resume`, `push`, `fetch`, `pull`, `merge-main`, `status`, `ci`, `finish`, `forget`, `clean`, and `bisect`.
+
+It detects whether you own the repo or are working from a fork, configures remotes accordingly, tracks the branches and remotes it creates, and can isolate AI coding agents in dedicated Git worktrees with `--worktree`.
+
+## Installation
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/gadenbuie/utpr/main/scripts/install.sh | bash
+```
+
+Or install from source with Go 1.25+:
+
+```bash
+go install github.com/gadenbuie/utpr@latest
+```
+
+Pre-built binaries for macOS, Linux, and Windows are available on the [releases page](https://github.com/gadenbuie/utpr/releases).

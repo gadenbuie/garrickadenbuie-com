@@ -1,0 +1,34 @@
+---
+title: "js4shiny"
+description: "Companion package for JavaScript for Shiny Users"
+summary: "Companion R package for the JavaScript for Shiny Users workshop, including literate JavaScript programming in R Markdown."
+date: '2019-08-18'
+slug: js4shiny
+image: js4shiny.png
+categories:
+  - Project
+tags:
+  - R Package
+  - JavaScript
+  - Shiny
+  - R Markdown
+  - Workshop
+links:
+- icon: book
+  name: Docs
+  url: https://pkg.js4shiny.com/
+- icon: github
+  name: Source
+  url: https://github.com/gadenbuie/js4shiny
+---
+
+`js4shiny` is the companion package for the **JavaScript for Shiny Users** rstudio::conf(2020) workshop.
+
+It includes components for literate JavaScript programming with R Markdown. The `js4shiny::html_document_js()` output format executes JavaScript chunks in the browser and displays logged messages and outputs in the document, much like a standard R chunk.
+
+```r
+# install.packages("remotes")
+remotes::install_github("gadenbuie/js4shiny")
+```
+
+See the [package documentation](https://pkg.js4shiny.com/) and `vignette("literate-javascript")` for more.

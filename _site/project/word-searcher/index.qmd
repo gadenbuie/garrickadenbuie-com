@@ -1,0 +1,30 @@
+---
+title: "🔤 Word Search Maker"
+description: "Printable, internationalized word search puzzles"
+summary: "Make customizable, printable word searches in seven languages — entirely in your browser."
+date: '2026-11-26'
+slug: word-searcher
+image: word-searcher.png
+categories:
+  - Project
+tags:
+  - Word Search
+  - Printables
+  - JavaScript
+  - i18n
+  - Browser
+  - Tools
+links:
+- icon: box-arrow-up-right
+  name: Try It
+  url: https://pkg.garrickadenbuie.com/word-searcher/
+- icon: github
+  name: Source
+  url: https://github.com/gadenbuie/word-searcher
+---
+
+Make customizable, **printable** word searches in seven languages — entirely in your browser, with no server and no network calls.
+
+Choose from holiday and seasonal presets or write a custom word list, then adjust the puzzle title, grid size, and difficulty: allow vertical, diagonal, or backwards words, let words share letters, and choose random or word-list filler letters. Generate a puzzle and print a clean, US Letter black-and-white layout with an optional answer key.
+
+The interface is fully internationalized and available in English, Spanish (Latin America and Spain), Portuguese (Brazil and Portugal), French, and German, with language and theme shareable through URL parameters.

@@ -403,7 +403,7 @@
     "href": "project/index.html",
     "title": "Projects",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\n{epoxy}\n\n\nExtra-strength glue for scripts, reports, and apps\n\n\n\nSep 20, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n🧼 cleanrmd\n\n\nClean Class-Less R Markdown HTML Documents\n\n\n\nJun 13, 2022\n\n\n\n\n\n\n\n\n\n\n\n\n\n🔮 rsthemes\n\n\nFull RStudio IDE and Syntax Themes\n\n\n\nOct 1, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n🍰 shrtcts\n\n\nMake anything an RStudio shortcut!\n\n\n\nSep 13, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n🎡 xaringanExtra\n\n\nA playground of enhancements and extensions for xaringan slides.\n\n\n\nJul 6, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\nℹ️ metathis\n\n\nand social media cards for R-made web things\n\n\n\nSep 11, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n⏲️ countdown\n\n\nA countdown timer for R Markdown slides and HTML docs\n\n\n\nMay 7, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n🤹 tidyexplain\n\n\nAnimations of tidyverse verbs using R, the tidyverse, and gganimate.\n\n\n\nAug 27, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n🎨 xaringanthemer\n\n\nGive your xaringan slides some style without (much) CSS\n\n\n\nMay 12, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n😂 ermoji\n\n\nRStudio Addin to Search and Copy Emoji\n\n\n\nApr 24, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n🕵️‍♂️ RegExplain\n\n\nAn RStudio addin slash utility belt for regular expressions\n\n\n\nApr 3, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n🍑 ggpomological: A Pomological ggplot2 Theme\n\n\nA ggplot2 theme based on the USDA Pomological Watercolor Collection\n\n\n\nFeb 16, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n📚 MC Test Analysis\n\n\nApps and reports for multiple-choice test analysis in R with Shiny\n\n\n\nJul 6, 2017\n\n\n\n\n\n\n\n\n\n\n\n\n\n🐿️ Sqrrl\n\n\nEasily build bespoke SQL queries programmatically in R\n\n\n\nJun 30, 2017\n\n\n\n\n\n\nNo matching items"
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n{epoxy}\n\n\nExtra-strength glue for scripts, reports, and apps\n\n\n\nSep 20, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n🧼 cleanrmd\n\n\nClean Class-Less R Markdown HTML Documents\n\n\n\nJun 13, 2022\n\n\n\n\n\n\n\n\n\n\n\n\n\n🔮 rsthemes\n\n\nFull RStudio IDE and Syntax Themes\n\n\n\nOct 1, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n🍰 shrtcts\n\n\nMake anything an RStudio shortcut!\n\n\n\nSep 13, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n🎡 xaringanExtra\n\n\nA playground of enhancements and extensions for xaringan slides.\n\n\n\nJul 6, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\nℹ️ metathis\n\n\nand social media cards for R-made web things\n\n\n\nSep 11, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n⏲️ countdown\n\n\nA countdown timer for R Markdown slides and HTML docs\n\n\n\nMay 7, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n🤹 tidyexplain\n\n\nAnimations of tidyverse verbs using R, the tidyverse, and gganimate.\n\n\n\nAug 27, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n🎨 xaringanthemer\n\n\nGive your xaringan slides some style without (much) CSS\n\n\n\nMay 12, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n😂 ermoji\n\n\nRStudio Addin to Search and Copy Emoji\n\n\n\nApr 24, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n🕵️‍♂️ RegExplain\n\n\nAn RStudio addin slash utility belt for regular expressions\n\n\n\nApr 3, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n🍑 ggpomological: A Pomological ggplot2 Theme\n\n\nA ggplot2 theme based on the USDA Pomological Watercolor Collection\n\n\n\nFeb 16, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n📚 MC Test Analysis\n\n\nApps and reports for multiple-choice test analysis in R with Shiny\n\n\n\nJul 6, 2017\n\n\n\n\n\n\n\n\n\n\n\n\n\n🐿️ Sqrrl\n\n\nEasily build bespoke SQL queries programmatically in R\n\n\n\nJun 30, 2017\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "project/ermoji/index.html",
@@ -452,7 +452,7 @@
     "href": "index.html#latest-projects",
     "title": "\n      Garrick\n      Aden-Buie\n    ",
     "section": "Latest Projects",
-    "text": "Latest Projects\n\n\n\n\n\n\n\n\n\n\n{epoxy}\n\n\nExtra-strength glue for scripts, reports, and apps\n\n\n\nSep 20, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n🧼 cleanrmd\n\n\nClean Class-Less R Markdown HTML Documents\n\n\n\nJun 13, 2022\n\n\n\n\n\n\n\n\n\n\n\n\n\n🔮 rsthemes\n\n\nFull RStudio IDE and Syntax Themes\n\n\n\nOct 1, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n🍰 shrtcts\n\n\nMake anything an RStudio shortcut!\n\n\n\nSep 13, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n🎡 xaringanExtra\n\n\nA playground of enhancements and extensions for xaringan slides.\n\n\n\nJul 6, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\nℹ️ metathis\n\n\nand social media cards for R-made web things\n\n\n\nSep 11, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n⏲️ countdown\n\n\nA countdown timer for R Markdown slides and HTML docs\n\n\n\nMay 7, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n🤹 tidyexplain\n\n\nAnimations of tidyverse verbs using R, the tidyverse, and gganimate.\n\n\n\nAug 27, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n🎨 xaringanthemer\n\n\nGive your xaringan slides some style without (much) CSS\n\n\n\nMay 12, 2018\n\n\n\n\n\n\nNo matching items"
+    "text": "Latest Projects\n\n\n\n\n\n\n\n\n\n\n🪡 seams\n\n\nA documentation framework for coding agents and the humans steering them\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n🔤 Word Search Maker\n\n\nPrintable, internationalized word search puzzles\n\n\n\nNov 26, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n🍺 New Brew\n\n\nWhat’s new in Homebrew since your last visit\n\n\n\nOct 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nHerdr Extensions\n\n\nPlugins and mods for the Herdr desktop app\n\n\n\nOct 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPi Extensions\n\n\nSmall extensions for the pi coding agent\n\n\n\nOct 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n⚡ Local LLM Speed Check\n\n\nBenchmark token generation for OpenAI-compatible local models\n\n\n\nAug 21, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nutpr\n\n\nA command-line tool for pull request workflows, inspired by usethis\n\n\n\nFeb 25, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto Extensions\n\n\nSmall add-ons for Quarto documents, websites, and slides\n\n\n\nJul 24, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\n{epoxy}\n\n\nExtra-strength glue for scripts, reports, and apps\n\n\n\nSep 20, 2023\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html#latest-talks",
@@ -2889,5 +2889,138 @@
     "title": "Extra Awesome xaringan Presentations",
     "section": "",
     "text": "Learn how to make extra awesome xaringan presentations with a few new packages\n\nxaringanthemer\nxaringanExtra\nmetathis\n\nthat add the extra touches needed to personalize your slides and make them stand out from the crowd."
+  },
+  {
+    "objectID": "project/word-searcher/index.html",
+    "href": "project/word-searcher/index.html",
+    "title": "🔤 Word Search Maker",
+    "section": "",
+    "text": "A standalone printable word-search generator that runs entirely in the browser — no server and no network calls.\nChoose from holiday and seasonal presets or write a custom word list, then adjust the puzzle title, grid size, and difficulty: allow vertical, diagonal, or backwards words, let words share letters, and choose random or word-list filler letters. Generate a puzzle and print a clean black-and-white layout with an optional answer key.\nThe interface is available in English, Spanish (Latin America and Spain), Portuguese (Brazil and Portugal), French, and German, with language and theme shareable through URL parameters."
+  },
+  {
+    "objectID": "project/starwarsdb/index.html",
+    "href": "project/starwarsdb/index.html",
+    "title": "starwarsdb",
+    "section": "",
+    "text": "starwarsdb packages data from the (now defunct) Star Wars API as a set of relational tables, or as an in-package DuckDB database, for teaching and practicing data manipulation.\ninstall.packages(\"starwarsdb\")\n\nlibrary(dplyr)\nlibrary(starwarsdb)\n\nx_wing_pilots &lt;- pilots %&gt;% filter(vehicle == \"X-wing\")\n\npeople %&gt;% semi_join(x_wing_pilots, by = c(name = \"pilot\"))\nThe package is designed for learning relational data workflows with tools like dplyr, dbplyr, and dm. Use starwars_connect() to practice remote database queries, or starwars_dm() to get a pre-configured dm object with primary and foreign keys. See the documentation for the data model and examples."
+  },
+  {
+    "objectID": "project/seams/index.html",
+    "href": "project/seams/index.html",
+    "title": "seams",
+    "section": "",
+    "text": "seams is a set of conventions and agent skills for building software with coding agents. It gives each kind of project information a home — accepted vision and rules as canon, design overviews and proposals as memory, and code, tests, and the running system as reality — so you and your agents can see what should guide the work and what is merely evidence.\nIt isn’t an application, agent harness, or work tracker. No service runs in the background, and no skill acts until invoked; you keep your preferred coding agent, tracker, and review tools."
+  },
+  {
+    "objectID": "project/seams/index.html#start-a-project",
+    "href": "project/seams/index.html#start-a-project",
+    "title": "seams",
+    "section": "Start a project",
+    "text": "Start a project\nnpx @grrrck/seams init\nThe command tells your agent to read the seams-adopt skill and walks through installing skills and adopting the conventions. The CLI is optional, and adoption covers either documentation and planning, the implementation workflow, or both. See the guide for details."
+  },
+  {
+    "objectID": "project/pi-extensions/index.html",
+    "href": "project/pi-extensions/index.html",
+    "title": "🧩 Pi Extensions",
+    "section": "",
+    "text": "A collection of extensions for the pi coding agent.\n\npi-clear — Adds /clear to start a fresh session without losing your current model and thinking level, unlike pi’s built-in /new. Install with pi install npm:@grrrck/pi-clear. Source\npi-hand-off — Adds /hand-off and /hand-off-relay to write a hand-off prompt from the current conversation and continue in a fresh session or with a different model, either for review or as a bounded autonomous relay. Install with pi install npm:@grrrck/pi-hand-off. Source\npi-cache-warm-decay — Replaces pi’s flat 15% idle continuation probability for prompt-cache warming with a configurable, telemetry-calibrated model that accounts for tracked background work and session engagement. Install from GitHub with pi install git:github.com/gadenbuie/pi-cache-warm-decay. Source\n\nFor pi-cache-warm-decay, pi’s cacheWarming setting must be \"idle\" for idle refreshes to happen."
+  },
+  {
+    "objectID": "project/lorem/index.html",
+    "href": "project/lorem/index.html",
+    "title": "📝 lorem",
+    "section": "",
+    "text": "lorem quickly generates lorem ipsum placeholder text with lorem::ipsum(), works inline in R Markdown, and includes an RStudio add-in for inserting placeholder text into the current document.\ninstall.packages(\"lorem\")\n\nlorem::ipsum(paragraphs = 2)\nIn R Markdown, use it in an inline chunk:\n`r lorem::ipsum(paragraphs = 2)`\nThe RStudio add-in lets you choose the number of paragraphs and sentences before inserting the text."
+  },
+  {
+    "objectID": "project/js4shiny/index.html",
+    "href": "project/js4shiny/index.html",
+    "title": "js4shiny",
+    "section": "",
+    "text": "js4shiny is the companion package for the JavaScript for Shiny Users rstudio::conf(2020) workshop.\nIt includes components for literate JavaScript programming with R Markdown. The js4shiny::html_document_js() output format executes JavaScript chunks in the browser and displays logged messages and outputs in the document, much like a standard R chunk.\n# install.packages(\"remotes\")\nremotes::install_github(\"gadenbuie/js4shiny\")\nSee the package documentation and vignette(\"literate-javascript\") for more."
+  },
+  {
+    "objectID": "project/ggweekly/index.html",
+    "href": "project/ggweekly/index.html",
+    "title": "🗓 ggweekly",
+    "section": "",
+    "text": "ggweekly makes it easy to create custom weekly planners and traditional calendars with ggplot2.\n# install.packages(\"remotes\")\nremotes::install_github(\"gadenbuie/ggweekly\")\n\nlibrary(ggweekly)\n\nggweek_planner(\n  start_day = \"2019-04-01\",\n  end_day = \"2019-06-30\"\n)\nPlanners can highlight project milestones with highlight_days, switch between ISO and epi weeks with week_start, customize weekend fills, and facet into full-year calendars. The repository includes examples of printable weekly planners and full-year PDF calendars."
+  },
+  {
+    "objectID": "project/gentle-ggplot2/index.html",
+    "href": "project/gentle-ggplot2/index.html",
+    "title": "📊 gentle-ggplot2",
+    "section": "",
+    "text": "An updated version of the talk originally given at the Tampa R Users Group, these slides walk through the grammar of graphics with ggplot2 using the gapminder dataset. A companion script makes it easy to follow along or review each plot later.\nThe materials were also presented at the ASA USF Student Chapter Data Analysis with R workshop."
+  },
+  {
+    "objectID": "project/gentle-ggplot2/index.html#follow-along",
+    "href": "project/gentle-ggplot2/index.html#follow-along",
+    "title": "📊 gentle-ggplot2",
+    "section": "Follow along",
+    "text": "Follow along\nInstall the two packages used in the examples:\ninstall.packages(c(\"tidyverse\", \"gapminder\"))\nThen use 0-companion-script.R to work through the plots at your own pace.\nThe text and images are available under CC BY 4.0 and the code under the MIT license."
+  },
+  {
+    "objectID": "project/herdr-extensions/index.html",
+    "href": "project/herdr-extensions/index.html",
+    "title": "🧩 Herdr Extensions",
+    "section": "",
+    "text": "A collection of plugins and mods for the Herdr desktop app.\n\nherdr-positron — Opens a Space’s directory in Positron, resolving the folder from the focused pane’s working directory (or the first pane as a fallback). Source\nherdr-mod-tab-host — A shared tab section so each Herdr mod gets its own button in the tab bar beside Files and Changes, without one big mod or a layout variant per mod. Source\nherdr-mod-roborev — Shows roborev’s review queue for the current checkout as a tab, with cancel and rerun controls. Source\nherdr-mod-plannotator — A Plannotator Inbox panel in the tab bar, showing waiting threads, reading and answering questions, and receiving annotations from sessions. Source\nherdr-mod-kata — A read-only kata issues tree in the side panel with status and branch filters, search, and detail views. Source\n\nThe mods are written against herdr-app 0.1.12. With herdr-mod-tab-host, the Roborev, Plannotator, and Kata mods become tabs in the side panel."
+  },
+  {
+    "objectID": "project/local-speed-check/index.html",
+    "href": "project/local-speed-check/index.html",
+    "title": "⚡ Local LLM Speed Check",
+    "section": "",
+    "text": "A browser-based benchmark for local LLM servers with OpenAI-compatible APIs — Ollama, LM Studio, vLLM, llama.cpp, and others. Watch tokens stream in real time with a live speed gauge, progress bar, and metrics including time to first token, generation speed, throughput, inter-token latency, and prompt and completion token counts.\nIt supports reasoning models with separate reasoning and response metrics, prompt-size presets, saved test history, cancelling mid-generation while keeping partial data, dark mode, and a live token generation chart. All data stays in your browser."
+  },
+  {
+    "objectID": "project/local-speed-check/index.html#quick-start",
+    "href": "project/local-speed-check/index.html#quick-start",
+    "title": "⚡ Local LLM Speed Check",
+    "section": "Quick start",
+    "text": "Quick start\nnpm install\nnpm run dev\nThen open http://localhost:5173. The dev server includes a CORS proxy so the app can connect to local LLM servers without extra CORS configuration. The hosted version is also available as a static site."
+  },
+  {
+    "objectID": "project/new-brew/index.html",
+    "href": "project/new-brew/index.html",
+    "title": "🍺 New Brew",
+    "section": "",
+    "text": "New Brew is a static site for catching up on new and updated Homebrew formulae and casks — the list you normally scroll past in the brew update preamble — presented as a scannable, console-styled timeline.\nIt tracks changes over a 60-day window, remembers what you’ve already seen, and links out to each project’s homepage and brew.sh page. The changes.json data is refreshed by a scheduled GitHub Action and published to the gh-pages branch."
+  },
+  {
+    "objectID": "project/quarto-extensions/index.html",
+    "href": "project/quarto-extensions/index.html",
+    "title": "🧩 Quarto Extensions",
+    "section": "",
+    "text": "A collection of small extensions for Quarto documents, websites, and slides. Each extension lives in its own repository and can be installed with quarto add gadenbuie/&lt;extension&gt;."
+  },
+  {
+    "objectID": "project/quarto-extensions/index.html#installation",
+    "href": "project/quarto-extensions/index.html#installation",
+    "title": "🧩 Quarto Extensions",
+    "section": "Installation",
+    "text": "Installation\nInstall an extension into a project’s _extensions directory with Quarto:\nquarto add gadenbuie/quarto-partials\nThen add filters or shortcodes to your document or _quarto.yml as described in each extension’s documentation."
+  },
+  {
+    "objectID": "project/shinyComponents/index.html",
+    "href": "project/shinyComponents/index.html",
+    "title": "✨ shinyComponents",
+    "section": "",
+    "text": "shinyComponents turns R Markdown documents into self-contained Shiny components — like web components meets Shiny modules. Write {ui}, {server}, {css}, {sass}, and {js} chunks in an R Markdown file, then load it with ShinyComponent$new().\n# install.packages(\"remotes\")\nremotes::install_github(\"gadenbuie/shinyComponents\")\n\nlibrary(shinyComponents)\nex &lt;- ShinyComponent$new(\"example-component.Rmd\")\nex$ui(message = \"Hello, world!\")\nex$server()\nPlain R chunks become shared global code, {ui} and {server} chunks become methods, and CSS/SASS/JavaScript chunks are collected by $assets(). The package is experimental."
+  },
+  {
+    "objectID": "project/utpr/index.html",
+    "href": "project/utpr/index.html",
+    "title": "utpr",
+    "section": "",
+    "text": "utpr brings the pull request workflow of usethis::pr_*() to any terminal — no R required. It wraps git and the GitHub API to handle the full PR round-trip: init, pause/resume, push, fetch, pull, merge-main, status, ci, finish, forget, clean, and bisect.\nIt detects whether you own the repo or are working from a fork, configures remotes accordingly, tracks the branches and remotes it creates, and can isolate AI coding agents in dedicated Git worktrees with --worktree."
+  },
+  {
+    "objectID": "project/utpr/index.html#installation",
+    "href": "project/utpr/index.html#installation",
+    "title": "utpr",
+    "section": "Installation",
+    "text": "Installation\ncurl -fsSL https://raw.githubusercontent.com/gadenbuie/utpr/main/scripts/install.sh | bash\nOr install from source with Go 1.25+:\ngo install github.com/gadenbuie/utpr@latest\nPre-built binaries for macOS, Linux, and Windows are available on the releases page."
   }
 ]

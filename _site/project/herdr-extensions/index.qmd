@@ -1,0 +1,27 @@
+---
+title: "Herdr Extensions"
+description: "Plugins and mods for the Herdr desktop app"
+summary: "A small collection of plugins and mods that integrate Positron, Roborev, Plannotator, and Kata into Herdr."
+date: '2026-10-06'
+slug: herdr-extensions
+image: herdr-extensions.png
+categories:
+  - Project
+tags:
+  - Herdr
+  - Mods
+  - Extensions
+  - Desktop
+  - Positron
+  - Coding Agents
+---
+
+A collection of plugins and mods for the [Herdr](https://herdr.dev) desktop app.
+
+- **`herdr-positron`** — Opens a Space's directory in [Positron](https://positron.posit.co/), resolving the folder from the focused pane's working directory (or the first pane as a fallback). [Source](https://github.com/gadenbuie/herdr-positron)
+- **`herdr-mod-tab-host`** — A shared tab section so each Herdr mod gets its own button in the tab bar beside Files and Changes, without one big mod or a layout variant per mod. [Source](https://github.com/gadenbuie/herdr-mod-tab-host)
+- **`herdr-mod-roborev`** — Shows [roborev](https://roborev.io)'s review queue for the current checkout as a tab, with cancel and rerun controls. [Source](https://github.com/gadenbuie/herdr-mod-roborev)
+- **`herdr-mod-plannotator`** — A [Plannotator](https://plannotator.ai) Inbox panel in the tab bar, showing waiting threads, reading and answering questions, and receiving annotations from sessions. [Source](https://github.com/gadenbuie/herdr-mod-plannotator)
+- **`herdr-mod-kata`** — A read-only [kata](https://katatracker.com) issues tree in the side panel with status and branch filters, search, and detail views. [Source](https://github.com/gadenbuie/herdr-mod-kata)
+
+The mods are written against `herdr-app` 0.1.12. With `herdr-mod-tab-host`, the Roborev, Plannotator, and Kata mods become tabs in the side panel.
