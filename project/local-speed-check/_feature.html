@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<body style="margin:0;width:1200px;height:750px;background:linear-gradient(135deg,#f2f0ff 0%,#fbfaff 48%,#eef8ff 100%);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#211b4f;display:flex;align-items:center;justify-content:center;">
+  <div style="width:1040px;display:grid;grid-template-columns:0.95fr 1.05fr;gap:58px;align-items:center;">
+    <div>
+      <div style="display:inline-flex;align-items:center;gap:8px;font-size:16px;letter-spacing:.15em;text-transform:uppercase;color:#5b46e8;font-weight:800;margin-bottom:22px;">
+        <span style="font-size:20px;">&#9889;</span> Local LLM benchmark
+      </div>
+      <div style="font-size:66px;line-height:.98;font-weight:800;letter-spacing:-.045em;color:#1e1845;">Local LLM<br>Speed Check</div>
+      <div style="font-size:26px;line-height:1.38;color:#5d5a78;margin-top:24px;">Benchmark token generation for OpenAI-compatible local models.</div>
+      <div style="display:flex;flex-wrap:wrap;gap:9px;margin-top:28px;font-family:'SF Mono',Menlo,monospace;font-size:15px;color:#4c3fd1;">
+        <span style="background:#e8e4ff;padding:7px 11px;border-radius:999px;">Ollama</span>
+        <span style="background:#e8e4ff;padding:7px 11px;border-radius:999px;">LM Studio</span>
+        <span style="background:#e8e4ff;padding:7px 11px;border-radius:999px;">vLLM</span>
+        <span style="background:#e8e4ff;padding:7px 11px;border-radius:999px;">llama.cpp</span>
+      </div>
+    </div>
+    <div style="background:#fff;border:1px solid #e2ddf8;border-radius:24px;box-shadow:0 30px 70px rgba(55,40,140,.18);padding:26px;">
+      <div style="background:linear-gradient(135deg,#6953f5,#8b5cf6);border-radius:18px;padding:24px 26px;color:#fff;display:flex;justify-content:space-between;align-items:end;">
+        <div>
+          <div style="font-size:16px;color:#ded9ff;letter-spacing:.04em;margin-bottom:6px;">Generation Speed</div>
+          <div style="font-size:54px;line-height:1;font-weight:800;letter-spacing:-.03em;">31.3 <span style="font-size:21px;font-weight:600;color:#ded9ff;">tokens/sec</span></div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:14px;color:#ded9ff;margin-bottom:4px;">Total Time</div>
+          <div style="font-family:'SF Mono',Menlo,monospace;font-size:24px;font-weight:700;">29.99s</div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:14px;">
+        <div style="background:#f6f4ff;border-radius:13px;padding:14px 16px;">
+          <div style="font-size:13px;color:#7a759b;">Time to First Token</div>
+          <div style="font-family:'SF Mono',Menlo,monospace;font-size:23px;font-weight:750;color:#2a2163;margin-top:4px;">2.93s</div>
+        </div>
+        <div style="background:#f6f4ff;border-radius:13px;padding:14px 16px;">
+          <div style="font-size:13px;color:#7a759b;">Generation Time</div>
+          <div style="font-family:'SF Mono',Menlo,monospace;font-size:23px;font-weight:750;color:#2a2163;margin-top:4px;">27.06s</div>
+        </div>
+        <div style="background:#f6f4ff;border-radius:13px;padding:14px 16px;">
+          <div style="font-size:13px;color:#7a759b;">Tokens</div>
+          <div style="font-family:'SF Mono',Menlo,monospace;font-size:23px;font-weight:750;color:#2a2163;margin-top:4px;">846</div>
+        </div>
+      </div>
+      <div style="margin-top:14px;background:#fbfafe;border:1px solid #ece8fb;border-radius:14px;padding:16px 18px 10px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <div style="font-size:14px;font-weight:700;color:#4d4780;">Token Generation Rate</div>
+          <div style="display:flex;gap:10px;font-size:11px;color:#8883a5;"><span>Response</span><span style="color:#f59e0b;">Reasoning</span></div>
+        </div>
+        <svg width="100%" height="104" viewBox="0 0 430 104" preserveAspectRatio="none" style="display:block;">
+          <line x1="0" y1="26" x2="430" y2="26" stroke="#ece9f8" stroke-width="1"/>
+          <line x1="0" y1="52" x2="430" y2="52" stroke="#ece9f8" stroke-width="1"/>
+          <line x1="0" y1="78" x2="430" y2="78" stroke="#ece9f8" stroke-width="1"/>
+          <polyline fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="0,66 18,48 35,76 52,55 70,80 87,60 105,72 122,42 140,74 157,62 175,78 192,55 210,68 228,47 245,74 262,59 280,79 298,58 315,66 332,48 350,82 367,66 385,55 402,74 420,59 430,64"/>
+          <polyline fill="none" stroke="#b9b3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="0,84 30,82 60,85 90,81 120,84 150,82 180,85 210,83 240,86 270,82 300,85 330,83 360,86 390,84 430,85"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
