@@ -1,0 +1,27 @@
+---
+title: "🍺 New Brew"
+description: "What's new in Homebrew since your last visit"
+summary: "A TUI-styled static site for catching up on new and updated Homebrew packages."
+date: '2026-10-08'
+slug: new-brew
+image: new-brew.png
+categories:
+  - Project
+tags:
+  - Homebrew
+  - Static Site
+  - TypeScript
+  - Vite
+  - Tools
+links:
+- icon: box-arrow-up-right
+  name: Website
+  url: https://pkg.garrickadenbuie.com/new-brew/
+- icon: github
+  name: Source
+  url: https://github.com/gadenbuie/new-brew
+---
+
+New Brew is a static site for catching up on new and updated Homebrew formulae and casks — the list you normally scroll past in the `brew update` preamble — presented as a scannable, console-styled timeline.
+
+It tracks changes over a 60-day window, remembers what you've already seen, and links out to each project's homepage and brew.sh page. The `changes.json` data is refreshed by a scheduled GitHub Action and published to the `gh-pages` branch.
