@@ -1,0 +1,37 @@
+---
+title: "✨ shinyComponents"
+description: "Shiny Components in R Markdown"
+summary: "Turn R Markdown documents into self-contained Shiny components."
+date: '2020-07-21'
+slug: shinyComponents
+image: shinyComponents.png
+categories:
+  - Project
+tags:
+  - R Package
+  - Shiny
+  - R Markdown
+  - Components
+  - Experimental
+links:
+- icon: github
+  name: Source
+  url: https://github.com/gadenbuie/shinyComponents
+- icon: book
+  name: Readme
+  url: https://github.com/gadenbuie/shinyComponents#readme
+---
+
+`shinyComponents` turns R Markdown documents into self-contained Shiny components — like web components meets Shiny modules. Write `{ui}`, `{server}`, `{css}`, `{sass}`, and `{js}` chunks in an R Markdown file, then load it with `ShinyComponent$new()`.
+
+```r
+# install.packages("remotes")
+remotes::install_github("gadenbuie/shinyComponents")
+
+library(shinyComponents)
+ex <- ShinyComponent$new("example-component.Rmd")
+ex$ui(message = "Hello, world!")
+ex$server()
+```
+
+Plain R chunks become shared global code, `{ui}` and `{server}` chunks become methods, and CSS/SASS/JavaScript chunks are collected by `$assets()`. The package is experimental.
