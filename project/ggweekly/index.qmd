@@ -1,0 +1,39 @@
+---
+title: "🗓 ggweekly"
+description: "Easy, printable, custom calendars and week planners"
+summary: "Create custom weekly planners and printable calendars with ggplot2."
+date: '2019-06-23'
+slug: ggweekly
+image: ggweekly.png
+categories:
+  - Project
+tags:
+  - R Package
+  - ggplot2
+  - Calendars
+  - Visualization
+  - Planning
+links:
+- icon: github
+  name: Source
+  url: https://github.com/gadenbuie/ggweekly
+- icon: book
+  name: Readme
+  url: https://github.com/gadenbuie/ggweekly#readme
+---
+
+`ggweekly` makes it easy to create custom weekly planners and traditional calendars with **ggplot2**.
+
+```r
+# install.packages("remotes")
+remotes::install_github("gadenbuie/ggweekly")
+
+library(ggweekly)
+
+ggweek_planner(
+  start_day = "2019-04-01",
+  end_day = "2019-06-30"
+)
+```
+
+Planners can highlight project milestones with `highlight_days`, switch between ISO and epi weeks with `week_start`, customize weekend fills, and facet into full-year calendars. The repository includes examples of printable weekly planners and full-year PDF calendars.
