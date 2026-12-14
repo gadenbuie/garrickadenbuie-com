@@ -1,0 +1,42 @@
+---
+title: "starwarsdb"
+description: "Relational data from the Star Wars API for learning and teaching"
+summary: "Star Wars data as relational tables or a DuckDB database for teaching data wrangling and databases."
+date: '2020-10-07'
+slug: starwarsdb
+image: starwarsdb.png
+categories:
+  - Project
+tags:
+  - R Package
+  - Data
+  - Teaching
+  - SQL
+  - DuckDB
+  - Star Wars
+links:
+- icon: book
+  name: Docs
+  url: https://pkg.garrickadenbuie.com/starwarsdb/
+- icon: braces-asterisk
+  name: CRAN
+  url: https://cran.r-project.org/package=starwarsdb
+- icon: github
+  name: Source
+  url: https://github.com/gadenbuie/starwarsdb
+---
+
+`starwarsdb` packages data from the (now defunct) **Star Wars API** as a set of relational tables, or as an in-package [DuckDB](https://duckdb.org) database, for teaching and practicing data manipulation.
+
+```r
+install.packages("starwarsdb")
+
+library(dplyr)
+library(starwarsdb)
+
+x_wing_pilots <- pilots %>% filter(vehicle == "X-wing")
+
+people %>% semi_join(x_wing_pilots, by = c(name = "pilot"))
+```
+
+The package is designed for learning relational data workflows with tools like **dplyr**, **dbplyr**, and **dm**. Use `starwars_connect()` to practice remote database queries, or `starwars_dm()` to get a pre-configured `dm` object with primary and foreign keys. See the [documentation](https://pkg.garrickadenbuie.com/starwarsdb/) for the data model and examples.
