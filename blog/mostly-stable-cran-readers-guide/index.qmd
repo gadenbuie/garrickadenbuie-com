@@ -1,0 +1,284 @@
+---
+title: "28 years of CRAN: mostly stable and unusually well curated"
+description: >
+  An interactive guide to Mostly Stable by Florian Sihler et al.:
+  28 years of CRAN's packages, their growth, dependencies, breaking changes, and risks.
+date: 2026-12-29
+image: feature.png
+image-alt: >
+  A feature card reading "Mostly stable: 28 years of CRAN" above a screenshot of the interactive package roots graphic, showing an average package and its growing dependency roots.
+categories:
+  - R
+  - CRAN
+  - Open Source
+  - Research
+page-layout: full
+toc: false
+format:
+  html:
+    include-in-header: readers-guide-style.html
+    include-after-body: readers-guide-script.html
+---
+
+<div class="rg">
+<section class="rg-intro" aria-label="About this guide"><div class="in">
+<p>A guide to <a href="https://arxiv.org/abs/2612.45205"><i>Mostly Stable: On the Health and Evolution of the 28 Year Old R Ecosystem</i></a> by Florian Sihler, Oliver Gerstl, Thomas Schöller, Julian Schubert, Ben Hermann and Matthias Tichy (arXiv, 28 December 2026).</p>
+</div></section>
+<section class="soil" aria-label="Dependencies of an average package, by year">
+<svg id="roots" role="img" aria-label="An average CRAN package above ground with its dependencies drawn as roots. The roots multiply as the year advances."></svg>
+<div class="in"><div><label for="yr"><span>Move through the years</span><output id="yrv">2026</output></label><input type="range" id="yr" min="2000" max="2026" value="2026"></div>
+<div><p id="rootsay" aria-live="polite"></p></div>
+<p class="k"><span class="dot f"></span>direct, with a version bound &ensp;<span class="dot"></span>direct, no bound &ensp;<span class="dot t"></span>pulled in indirectly</p>
+<p class="k">Counts are yearly means from <a href="https://arxiv.org/html/2612.45205v1#S4.F7">Fig. 7</a> and <a href="https://arxiv.org/html/2612.45205v1#S4.F6">Fig. 6</a>, rounded.</p></div></section>
+<nav aria-label="Chapters"><div class="in"><a href="#study">The study</a><a href="#growth">Growth</a><a href="#roots-deeper">Dependencies</a><a href="#breakage">Breaking changes</a><a href="#care">Maintenance</a><a href="#language">Language</a><a href="#hubs">Security</a><a href="#people">People</a><a href="#verdict">Verdict</a><a href="#recall">Recall</a></div></nav>
+<div class="rg-body">
+
+<section class="ch" id="study"><div class="in">
+<h2>A study of the code itself, not only its metadata</h2>
+<p class="lead">Your analysis is only as reliable as the packages you use for it. The authors asked how CRAN has changed, how healthy it is, and how it differs from other ecosystems.</p>
+<div class="beat"><div>
+<h3>Most earlier studies looked only at metadata</h3>
+<p>The authors first surveyed 76 papers on the R ecosystem, published from 2009 to 2026. In about 59% of them, the researchers used only metadata such as declared dependencies, authors and downloads. You can’t learn from metadata which functions get called, which calls are security-sensitive, or which changes break an API.</p>
+<blockquote><p>“No prior study applies dataflow analysis to the full release history of the R ecosystem”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S2">Section II, State of the art</a></cite></blockquote>
+<p>In this study, the authors parsed every version with <a href="https://github.com/flowr-analysis/flowr">flowR</a>, a static analysis framework for R, and used 74 queries to collect facts at four levels. Run one after another, the analyses would have taken about 12.7 days. The results came to about 56 GB of JSON. <a href="https://arxiv.org/html/2612.45205v1#S3">III</a></p>
+</div><figure><h4>What was analysed, from 27 January 1998 to 4 April 2026</h4>
+<div class="scale"><div><b>23,765</b><span>packages</span><em>10 queries each: downloads, Task Views</em></div><div><b>165,496</b><span>package versions</span><em>22 queries each</em></div><div><b>14.2 million</b><span>functions</span><em>32 queries each</em></div><div><b>1.97 million</b><span>symbols</span><em>10 queries each</em></div></div>
+<figcaption>From <a href="https://arxiv.org/html/2612.45205v1#S2.F2">Fig. 2</a>. Archived packages were included, along with the base packages from 124 R releases. 94 packages with no analysable R code were left out.</figcaption></figure></div>
+<div class="beat"><div>
+<h3>“Healthy” and “stable” mean different things here</h3>
+<p>The authors called the ecosystem <i>stable</i> when median package size, complexity and use of language features change slowly. <i>Health</i> is a broader idea:</p>
+<blockquote><p>“[Health is] the long-term capacity of a package ecosystem to deliver reliable, maintained, and discoverable software to its users”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S1">Section I, Introduction</a></cite></blockquote>
+<p>Keep both definitions in mind as you read, because CRAN can be stable and still have health problems. In the authors’ words, “stability alone does not guarantee health.”</p>
+</div><figure><h4>Four parts of ecosystem health, and how each is measured</h4>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="hx" viewBox="-14 -16 28 32"><path d="M0-15 13-7.5V7.5L0 15-13 7.5V-7.5Z"/></symbol><symbol id="pn" viewBox="-14 -14 28 32"><circle cy="-5" r="7"/><path d="M-13 17a13 13 0 0 1 26 0Z"/></symbol></svg>
+<div class="four">
+<div><svg viewBox="0 0 260 130" role="img" aria-label="One maintainer connected to six packages, beside two maintainers with one package each"><g stroke="var(--b)" stroke-width="2"><path d="M80 92 20 28M80 92 44 28M80 92 68 28M80 92 92 28M80 92 116 28M80 92 140 28"/></g><g stroke="var(--g)" stroke-width="2"><path d="M188 92V28M236 92V28"/></g><g fill="var(--a)"><use href="#hx" x="9" y="12" width="22" height="26"/><use href="#hx" x="33" y="12" width="22" height="26"/><use href="#hx" x="57" y="12" width="22" height="26"/><use href="#hx" x="81" y="12" width="22" height="26"/><use href="#hx" x="105" y="12" width="22" height="26"/><use href="#hx" x="129" y="12" width="22" height="26"/><use href="#hx" x="177" y="12" width="22" height="26"/><use href="#hx" x="225" y="12" width="22" height="26"/></g><use href="#pn" x="61" y="84" width="38" height="43" fill="var(--b)"/><g fill="var(--g)"><use href="#pn" x="169" y="84" width="38" height="43"/><use href="#pn" x="217" y="84" width="38" height="43"/></g></svg>
+<h5>Sustainability</h5><p class="qn">Who keeps it going?</p><p>How few maintainers account for most downloads; whether inactive packages are archived</p><a href="#people">People</a></div>
+<div><svg viewBox="0 0 260 130" role="img" aria-label="A package next to a checklist with two items ticked and one empty"><use href="#hx" x="14" y="7" width="100" height="115" fill="var(--a)"/><g stroke="var(--bg)" stroke-width="6" stroke-linecap="round"><path d="M42 50H78M50 65H88M42 80H70"/></g><g fill="none" stroke="var(--g)" stroke-width="2.5"><rect x="140" y="14" width="24" height="24" rx="5"/><rect x="140" y="53" width="24" height="24" rx="5"/><rect x="140" y="92" width="24" height="24" rx="5" stroke="var(--b)"/></g><path d="M145 26l6 6 10-13M145 65l6 6 10-13" fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><g stroke="var(--g)" stroke-width="7" stroke-linecap="round"><path d="M180 26H240M180 65H224M180 104H234"/></g></svg>
+<h5>Quality</h5><p class="qn">Is the code in good shape?</p><p>Tests, code smells, dead code, complexity, security-sensitive calls</p><a href="#care">Maintenance</a>, <a href="#hubs">Security</a></div>
+<div><svg viewBox="0 0 260 130" role="img" aria-label="An updated package with two dependents. One connection still works and the other is broken"><path d="M84 58 184 28" stroke="var(--g)" stroke-width="3"/><path d="M84 72 122 83M146 91 184 102" stroke="var(--b)" stroke-width="3"/><path d="M127 76l-3 16M144 82l-3 16" stroke="var(--b)" stroke-width="3" stroke-linecap="round"/><use href="#hx" x="10" y="21" width="76" height="88" fill="var(--a)"/><text x="48" y="71" text-anchor="middle" style="fill:var(--bg);font-size:19px;font-weight:700">2.0</text><use href="#hx" x="182" y="4" width="42" height="48" fill="var(--g)"/><use href="#hx" x="182" y="78" width="42" height="48" fill="var(--b)"/></svg>
+<h5>Evolvability</h5><p class="qn">Can it change without breaking things?</p><p>Dependency depth, version bounds, undisclosed breaking changes, response to deprecations</p><a href="#roots-deeper">Dependencies</a>, <a href="#breakage">Breaking changes</a>, <a href="#language">Language</a></div>
+<div><svg viewBox="0 0 260 130" role="img" aria-label="A magnifying glass held over one package among many"><g fill="var(--g)"><use href="#hx" x="8" y="8" width="32" height="37"/><use href="#hx" x="48" y="8" width="32" height="37"/><use href="#hx" x="180" y="8" width="32" height="37"/><use href="#hx" x="220" y="8" width="32" height="37"/><use href="#hx" x="28" y="47" width="32" height="37"/><use href="#hx" x="200" y="47" width="32" height="37"/><use href="#hx" x="8" y="86" width="32" height="37"/><use href="#hx" x="48" y="86" width="32" height="37"/><use href="#hx" x="220" y="86" width="32" height="37"/></g><path d="M156 86 188 118" stroke="var(--ink)" stroke-width="11" stroke-linecap="round"/><circle cx="126" cy="56" r="42" fill="var(--bg)" stroke="var(--ink)" stroke-width="6"/><use href="#hx" x="100" y="26" width="52" height="60" fill="var(--a)"/></svg>
+<h5>Discoverability</h5><p class="qn">Can people find it and cite it?</p><p>Documentation, citation metadata, Task Views</p><a href="#people">People</a></div></div>
+<figcaption>Condensed from <a href="https://arxiv.org/html/2612.45205v1#S1">Section I</a>.</figcaption></figure></div>
+</div></section>
+
+
+<section class="stop"><div class="in guess" data-a="50.8" data-lo="0" data-hi="100"></div></section>
+
+<section class="ch" id="growth"><div class="in">
+<h2>CRAN has more packages, but they aren’t getting bigger</h2>
+<p class="lead">More packages are published every year. The typical package, and the typical function inside it, looks much as it did two decades ago.</p>
+<div class="beat"><div>
+<h3>Growth is now linear, not exponential</h3>
+<p>In 2025, 2,188 new packages and 6,787 updates were released on CRAN. Researchers reported exponential growth until 2017. Since 2016, a straight line has been a better fit for the cumulative count (R² of 0.998, against 0.980 for an exponential).</p>
+<p>If the trend continues, CRAN will have about 48,900 packages in 2035, twice today’s number. In that year alone, volunteers would need to review roughly 3,100 new packages and 9,200 updates.</p>
+<blockquote><p>“This is a lower bound, as it excludes rejected submissions.”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S4.SS1.SSS1">Section IV-A1, Ecosystem growth</a></cite></blockquote>
+</div><figure id="f-rel"><h4>Releases per year</h4></figure></div>
+<div class="beat"><div>
+<h3>CRAN is much smaller than npm or PyPI</h3>
+<p>The authors linked CRAN’s size to its firm policies. Volunteers review new and failing submissions by hand, authors go through rounds of corrections, and reverse dependencies are checked. Because people do this work in their own time, there is a natural limit on how fast CRAN can grow. <a href="https://arxiv.org/html/2612.45205v1#S4.SS1">IV-A</a></p>
+</div><figure id="f-sq"><h4>Packages available, drawn to scale by area</h4><label class="sw" for="ov"><input type="checkbox" role="switch" id="ov"><span>Overlay the boxes</span></label><div class="sq"><i></i><i></i><i></i><u></u><u></u><u></u><div><b>npm</b><span>4.0 million</span></div><div><b>PyPI</b><span>796,436</span></div><div><b>CRAN</b><span>23,765</span></div></div></figure></div>
+<div class="beat"><div>
+<h3>Most downloads go to a few packages</h3>
+<p>ggplot2 is the most downloaded package, at about 183 million. The median package has about 25,000 downloads. Note the log scale: each labelled step is a hundred times the one before.</p>
+<blockquote><p>“The ecosystem is highly skewed, with a small fraction of old, but still actively maintained packages accounting for the majority of downloads”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S4.SS1.SSS2">Section IV-A2, Download distribution</a></cite></blockquote>
+<p>About 34% of packages were updated in the past year. Another 58% weren’t, but they are still compatible with current R. We know this because the CRAN team archives packages that aren’t. The authors added a caution: “Some of them may nevertheless be abandoned rather than designed to stay compatible.”</p>
+</div><figure id="f-dl"><h4>How many packages have how many downloads</h4></figure></div>
+<div class="beat"><div>
+<h3>The typical function has barely changed</h3>
+<p>The median package has stayed at about 1,485 lines of R, or 2,929 lines if you include vignettes and compiled code. Functions have a median of 32 lines and a mean of four parameters. The time flowR needed to analyse a package was also flat, at a median of 276 ms, so the authors concluded that complexity hasn’t grown independently of size.</p>
+<p>Individual packages do grow, though. After five years of releases, a package is larger by a median factor of 1.72, or 4.87 in the top 100. The overall median stays flat because authors keep adding small new packages. <a href="https://arxiv.org/html/2612.45205v1#S4.SS1.SSS3">IV-A3</a>, <a href="https://arxiv.org/html/2612.45205v1#S4.SS3.SSS2">IV-C2</a></p>
+</div><figure id="f-fn"><h4>The average function, year by year</h4></figure></div>
+</div></section>
+
+
+<section class="ch tint" id="roots-deeper"><div class="in">
+<h2>Packages have more and more dependencies</h2>
+<p class="lead">Package size is stable, but dependencies aren’t. “The one real structural shift is in the dependency graph.” <a href="https://arxiv.org/html/2612.45205v1#S5.SS1">V-A</a></p>
+<div class="beat"><div>
+<h3>The average package has about six direct dependencies and twenty-eight in total</h3>
+<p>The average package now has 5.6 direct dependencies, up from about 2 in 2000. If you also count the dependencies of those dependencies, the total is about 28. That total has risen almost every year, and the authors explained why it matters:</p>
+<blockquote><p>“[E]very added edge is another path along which a broken upstream release can cascade”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S5.SS1">Section V-A, How R has changed</a></cite></blockquote>
+<p>Switch to the top 100 and you’ll see much lower numbers. The most downloaded packages have about 9 dependencies in total.</p>
+</div><figure id="f-deps"><h4>Mean dependencies per package</h4></figure></div>
+<div class="beat"><div>
+<h3>More standard version numbers, fewer version bounds</h3>
+<p>Package authors increasingly use version numbers that follow semantic versioning, even though CRAN doesn’t require it. Over the same period, they have become less likely to set a minimum version for their dependencies, such as <code>dplyr (>= 1.1.0)</code>. Only 30.8% of dependencies have a bound.</p>
+<p>R has no native lockfile, so what you get depends on the day you install:</p>
+<blockquote><p>“An installation today may pull different transitive versions next month.”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S5.SS1">Section V-A, How R has changed</a></cite></blockquote>
+<p>Authors of the top 100 packages are doing the opposite and adding bounds. The researchers suggested that they may be more aware of the risk.</p>
+<p class="note">The researchers could check only whether a version number was well formed. In their words, they “cannot infer whether maintainers intend SemVer.” <a href="https://arxiv.org/html/2612.45205v1#S4.SS2.SSS1">IV-B1</a></p>
+</div><figure id="f-sem"><h4>Well-formed version numbers and version bounds</h4></figure></div>
+</div></section>
+
+
+<section class="stop"><div class="in guess" data-a="29.6" data-lo="0" data-hi="100"></div></section>
+
+<section class="ch" id="breakage"><div class="in">
+<h2>Breaking changes are common and rarely announced</h2>
+<p class="lead">The authors compared about 138,500 pairs of consecutive versions. In 29.6% of them, at least one public function changed in a way that could break code calling it.</p>
+<div class="beat"><div>
+<h3>What counts as a breaking change?</h3>
+<p>The authors looked at function signatures. They counted a change as breaking if a public function was removed, a required parameter was added or removed, or a positional parameter moved. Try some edits on a made-up function.</p>
+<p>Choose the last option to see what this definition left out. A function can have the same signature and still return different numbers. The authors tracked some changes in behaviour, but they didn’t include them in these counts.</p>
+<p class="src">Rule from <a href="https://arxiv.org/html/2612.45205v1#S4.SS2.SSS3">IV-B3</a>. The function is our example, not the paper’s.</p>
+</div><figure id="f-rule"><h4>Edit a function and see how the paper would classify it</h4><div class="btns"></div><pre id="sig" class="sig"></pre><p id="ver" class="ver" aria-live="polite"></p></figure></div>
+<div class="beat"><div>
+<h3>Even patch releases contain breaking changes</h3>
+<p>Under semantic versioning, breaking changes belong in major releases. On CRAN, there is one in nearly a quarter of patch releases. The top 100 packages are only slightly better: 26.8% of all their updates have a breaking change, compared with 29.6% overall.</p>
+<blockquote><p>“Around 23.4 % of patch releases and 37.9 % of minor releases carry at least one breaking API change, leaving downstream consumers exposed to silent failures that human review cannot prevent.”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S4.SS2.SSS3">Section IV-B, Finding B</a></cite></blockquote>
+<p>Researchers have found the same pattern in Maven and other ecosystems. <a href="https://arxiv.org/html/2612.45205v1#S5.SS3">V-C</a></p>
+</div><figure><h4>Releases with at least one breaking change</h4><div class="bars"><div><span>Patch (1.2.3 to 1.2.4)</span><b>23.4%</b><s style="--w:23.4%;--k:var(--b)"></s></div><div><span>Minor (1.2.3 to 1.3.0)</span><b>37.9%</b><s style="--w:37.9%;--k:var(--b)"></s></div><div><span>Major (1.2.3 to 2.0.0)</span><b>54.8%</b><s style="--w:54.8%"></s></div></div></figure></div>
+<div class="beat"><div>
+<h3>Few breaking changes are mentioned in the changelog</h3>
+<p>Each dot is a release in which the authors detected a breaking change. It is filled if the package’s changelog mentions one. Across CRAN that is 3.8% of these releases. In the top 100 it is 17.5%, which is over four times better but still fewer than one in five.</p>
+<p>Across all releases, package authors reported a breaking change in 3.6%, while the researchers found one in 29.6%. That is more than eight times as many. <a href="https://arxiv.org/html/2612.45205v1#S4.SS3.SSS4">IV-C4</a></p>
+<p class="note">Reported shares are lower bounds. The researchers classified changelog entries with keyword rules that matched only unambiguous phrases.</p>
+</div><figure id="f-say"><h4>Of 100 releases with a detected breaking change</h4><div class="dots" role="img"></div><p class="ver" aria-live="polite"></p></figure></div>
+<div class="beat"><div>
+<h3>Breaking changes are slowly becoming less common</h3>
+<p>Compared with a decade ago, functions are removed or given new signatures in a smaller share of updates. Breaking changes are more common in young packages. In mature ones, authors tend to add functions or leave the API alone. Over the full history, about 88,900 functions were removed, 304,800 were added, and 112,100 signature changes were breaking.</p>
+<p>Functions with breaking signature changes are also more complex, with a mean cyclomatic complexity of 8.5, compared with 4.8 for stable ones.</p>
+</div><figure id="f-api"><h4>Version pairs by their strongest API change</h4></figure></div>
+</div></section>
+
+
+<section class="ch tint" id="care"><div class="in">
+<h2>Releases are small, and tests are optional</h2>
+<p class="lead">In a typical release, 22 lines of R change, and the typical gap between releases is 105 days. The authors saw this as a good fit with CRAN’s review model, which favours small, conservative updates.</p>
+<div class="beat"><div>
+<h3>Four packages in ten have neither tests nor vignettes</h3>
+<p>Every package must pass <code>R CMD check</code>, but tests are optional. About 44% of packages have a test suite, usually written with testthat. Another 17% have only vignettes. For the rest, the only sign of quality is a runnable example, which 97.8% of all packages have.</p>
+<p>In packages with tests, a median of half the exported functions are called from the test suite. Among the top 100 packages, 88% have tests. <a href="https://arxiv.org/html/2612.45205v1#S4.SS3.SSS6">IV-C6</a></p>
+</div><figure><h4>What packages ship in their latest version</h4><div class="stack" role="img" aria-label="43.6% have a test suite, 16.6% only vignettes, 39.8% neither"><i style="--w:43.58;--k:var(--a)"></i><i style="--w:16.57;--k:var(--c)"></i><i style="--w:39.85;--k:var(--g)"></i></div><ul class="keys"><li style="--k:var(--a)"><i></i><b>43.6%</b> a test suite</li><li style="--k:var(--c)"><i></i><b>16.6%</b> vignettes but no tests</li><li style="--k:var(--g)"><i></i><b>39.8%</b> neither</li></ul></figure></div>
+<div class="beat"><div>
+<h3>Tests and vignettes became common in the 2010s</h3>
+<p>Almost no packages had them until the early 2010s, and the share has risen steadily since. The dashed lines are the years when key packages were first released.</p>
+<p>Many packages are still untested, including 52.8% of those that ever had a detected breaking change.</p>
+<blockquote><p>“Missing tests matter for research code, where an undisclosed API break can silently change a computed result without raising an error.”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S4.SS3.SSS6">Section IV-C6, Testing</a></cite></blockquote>
+<p class="note">These are lower bounds, because only known test frameworks were detected. Figures before 2015 are based on far fewer packages.</p>
+</div><figure id="f-test"><h4>Packages with tests, vignettes and examples</h4></figure></div>
+<div class="beat"><div>
+<h3>Most uncalled functions stay uncalled</h3>
+<p>The median package has 4 functions that are neither exported nor called from anywhere inside it, about 11% of all its functions. The authors saw this as a sign of missing care. Most of these functions are never called later, and never removed. <a href="https://arxiv.org/html/2612.45205v1#S4.SS3.SSS1">IV-C1</a></p>
+<p>The authors also found that 16.3% of packages call a deprecated or superseded function, which isn’t a failure in <code>R CMD check</code>. With the jarl linter, they found at least one problem in 88.5% of packages, and in every one of the top 100. <a href="https://arxiv.org/html/2612.45205v1#S4.SS3.SSS5">IV-C5</a>, <a href="https://arxiv.org/html/2612.45205v1#S4.SS3.SSS7">IV-C7</a></p>
+</div><figure><h4>What becomes of an uncalled function</h4><div class="stack" role="img" aria-label="64.6% stay dormant, 23.9% are called later, 11.5% are removed"><i style="--w:64.6;--k:var(--g)"></i><i style="--w:23.9;--k:var(--a)"></i><i style="--w:11.5;--k:var(--b)"></i></div><ul class="keys"><li style="--k:var(--g)"><i></i><b>64.6%</b> still dormant today</li><li style="--k:var(--a)"><i></i><b>23.9%</b> called in a later version</li><li style="--k:var(--b)"><i></i><b>11.5%</b> removed</li></ul></figure></div>
+</div></section>
+
+<section class="ch" id="language"><div class="in">
+<h2>Newer R features are mostly used in newer packages</h2>
+<p class="lead">Package authors are slow to adopt new R features. Features from R 1.x and 2.x are used in most packages, while those from 3.x and 4.x are still uncommon.</p>
+<div class="beat"><div>
+<h3>Look at one feature at a time</h3>
+<p>Pick a feature to see how its use has changed. In the bars below the chart, you can compare packages that already existed when the feature was released with packages published afterwards.</p>
+<p id="lsay" aria-live="polite" style="min-height:7.5em"></p>
+<blockquote><p>“[L]anguage features rarely get back-ported once a package is established”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S4.SS4.SSS3">Section IV-D3, Feature migration</a></cite></blockquote>
+</div><figure id="f-lang"><h4>Share of packages using a feature</h4><div class="btns"></div></figure></div>
+<div class="beat"><div>
+<h3>Authors respond quickly to CRAN policy</h3>
+<p>With <code><span>:</span><span>:</span><span>:</span></code>, you can use another package’s internal functions. The CRAN team began discouraging it in mid 2013, and it is now reported in <code>R CMD check</code>. Use fell from about 9.6% of packages to 0.8%, with about two thirds of that drop inside a year.</p>
+<blockquote><p>“When CRAN actively discourages a feature (e.g., <span>:</span><span>:</span><span>:</span>), adoption reverses quickly and ecosystem-wide”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S4.SS4.SSS4">Section IV-D, Finding D</a></cite></blockquote>
+<p>Keep this example in mind, because the authors came back to it in their recommendations.</p>
+</div><figure id="f-ns3"><h4>Packages using <code><span>:</span><span>:</span><span>:</span></code></h4></figure></div>
+<div class="beat"><div>
+<h3>S3 is still the most common object system</h3>
+<p>R has several object systems, and they are only partly compatible. S3 is used in 57% of packages and S4 in 20%. R6 and the newer S7 aren’t yet widely used. The authors also found potentially problematic non-standard evaluation in 36.4% of packages.</p>
+<p>Of the features introduced since R 1.1.0, 144 aren’t used in any current package. Only 20 of those were added in R 4.x, so most aren’t simply too new. <a href="https://arxiv.org/html/2612.45205v1#S4.SS4.SSS1">IV-D1</a></p>
+</div><figure><h4>Packages using any new feature, by the R version that introduced it</h4><div class="bars"><div><span>R 1.x</span><b>96.4%</b><s style="--w:96.4%"></s></div><div><span>R 2.x</span><b>83.5%</b><s style="--w:83.5%"></s></div><div><span>R 3.x</span><b>28.5%</b><s style="--w:28.5%"></s></div><div><span>R 4.x</span><b>11.8%</b><s style="--w:11.8%"></s></div></div></figure></div>
+</div></section>
+
+<section class="ch tint" id="hubs"><div class="in">
+<h2>Packages are simple inside, but depend heavily on a few others</h2>
+<p class="lead">The authors analysed 224 million call sites. Most packages are small and have short call chains, and in the typical package most calls are to functions from other packages.</p>
+<div class="beat"><div>
+<h3>Short call chains, many calls to other packages</h3>
+<p>In the median package, the longest call chain is just 2 calls. At the 95th percentile it is 6. About 74% of a package’s functions are connected to its larger call graph, and the rest are standalone helpers. The authors saw this as a reflection of R’s script-like style.</p>
+<p>Two thirds of call sites, however, are calls to another package, and most of those go to a handful of infrastructure packages. If one of these is faulty or compromised, thousands of dependents can be affected. <a href="https://arxiv.org/html/2612.45205v1#S4.SS5.SSS2">IV-E2</a></p>
+</div><figure><h4>Call sites in the median package</h4><div class="stack" role="img" aria-label="67.5% cross a package boundary, 32.5% stay inside"><i style="--w:67.45;--k:var(--b)"></i><i style="--w:32.55;--k:var(--g)"></i></div><ul class="keys"><li style="--k:var(--b)"><i></i><b>67.5%</b> cross into another package</li><li style="--k:var(--g)"><i></i><b>32.5%</b> stay within it</li></ul></figure></div>
+<div class="beat"><div>
+<h3>Security-sensitive calls are more common in popular packages</h3>
+<p>Functions such as <code>eval</code> and <code>system</code> are used to run code or shell commands that can’t be fully checked with static analysis.</p>
+<blockquote><p>“A package that passes “R CMD check” may still generate code or shell out to read and exfiltrate data at runtime”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S4.SS5.SSS3">Section IV-E3, Security-sensitive calls</a></cite></blockquote>
+<p>About 24% of all packages have at least one such call, compared with 57% of the top 100. This isn’t always a problem: “Some of these reflect deliberate and benign abstractions.” gert and git2r, for example, are R interfaces to Git. The authors were more concerned about unguarded use. In a Shiny app, for instance, an attacker might be able to steal data or run code, which would affect everyone using the app.</p>
+<p>They also mentioned two newer factors: LLM-assisted code, and packages such as ellmer, with which models can run R code in a session. LLM involvement is disclosed in the metadata of only 135 packages.</p>
+</div><figure id="f-sec"><h4>Packages using each type of call</h4></figure></div>
+</div></section>
+
+<section class="ch" id="people"><div class="in">
+<h2>There are 12,648 maintainers, and 14 of them account for half of all downloads</h2>
+<p class="lead">Most maintainers look after exactly one package. A small group looks after the packages that nearly everybody uses.</p>
+<div class="beat"><div>
+<h3>How many people would have to leave to orphan half of all downloads?</h3>
+<p>The authors called this the <i>download-weighted truck factor</i>. To work it out, rank maintainers by the downloads of their packages and count down from the top. The top five account for a quarter of all downloads, and the top 14 for half.</p>
+<p>These 14 people include current and former members of Posit and R Core. Going by e-mail domain, they belong to 5 organisations, with 2 using personal addresses. Posit’s packages account for 34.2% of all downloads. The authors saw this both as a concentration of risk and as a possible source of support for maintainers. <a href="https://arxiv.org/html/2612.45205v1#S4.SS6.SSS2">IV-F2</a>, <a href="https://arxiv.org/html/2612.45205v1#S5.SS2.SSSx1">V-B</a></p>
+</div><figure id="f-tf"><h4>Share of downloads held by the top maintainers</h4><div class="ui"><label for="tn" class="tl"><span>Top maintainers</span><output id="tnv"></output></label><input type="range" id="tn" min="1" max="100" value="14"></div></figure></div>
+<div class="beat"><div>
+<h3>Even fewer people run CRAN itself</h3>
+<p>R Core has 19 members and the CRAN team has 9, but each person has specific duties. Only 3 or 4 people process all incoming submissions.</p>
+<blockquote><p>“In practice the operational backbone of CRAN, the submission gateway, source archive, and the bulk of cross-platform QA, rests on just a couple of volunteers, whose departure would not merely orphan packages but orphan the platform the R ecosystem relies upon.”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S4.SS6.SSS1">Section IV-F1, Maintainer concentration</a></cite></blockquote>
+<p>Some maintainers are very experienced: 901 have been active for ten years or more, compared with a median of 3 years. Nearly a quarter of packages (23.5%) have had a change of maintainer.</p>
+</div><figure><h4>From contributors to gatekeepers</h4><div class="ppl"><div><b>12,648</b><span>maintainer identities, counted by e-mail address</span></div><div><b>14</b><span>account for half of all downloads</span></div><div><b>3–4</b><span>process every submission to CRAN</span></div></div></figure></div>
+<div class="beat"><div>
+<h3>Packages are easy to find and cite</h3>
+<p>Discoverability is CRAN’s greatest strength. Documentation is required for every export, 60.2% of packages are fully documented, and packages with vignettes have a median of 2. Volunteers maintain 49 Task Views, which include 20.9% of packages. Authors can also add machine-readable citation data, which is possible in few other ecosystems. <a href="https://arxiv.org/html/2612.45205v1#S4.SS6.SSS3">IV-F3</a></p>
+</div><figure><h4>Signals that help people find and trust a package</h4><div class="bars"><div><span>Fully documented</span><b>60.2%</b><s style="--w:60.2%"></s></div><div><span>Source repository linked</span><b>51.2%</b><s style="--w:51.22%"></s></div><div><span>Author ORCID listed</span><b>37.3%</b><s style="--w:37.32%"></s></div><div><span>In at least one Task View</span><b>20.9%</b><s style="--w:20.93%"></s></div></div></figure></div>
+</div></section>
+
+
+<section class="ch verdict" id="verdict"><div class="in">
+<h2>CRAN’s policies work, but they don’t cover every kind of problem</h2>
+<blockquote><p>“CRAN’s governance is effective at what it was designed for, yet misses the class of failures that determine whether data analyses built on top of the ecosystem remain secure and reproducible.”</p><cite>Sihler et al. (2026), <a href="https://arxiv.org/html/2612.45205v1#S5">Section V, Discussion</a></cite></blockquote>
+<div class="vs"><div class="h"></div><div class="h">Holding up</div><div class="h">Under strain</div>
+<h3>Discoverability</h3><p>Mandatory documentation, Task Views, citation data</p><p>Anything beyond the required docs is optional, and most likely to be missing from niche packages</p>
+<h3>Sustainability</h3><p>Steady linear growth; packages that stop working with R are archived</p><p>14 maintainers account for half of all downloads; a couple of volunteers run the platform</p>
+<h3>Quality</h3><p>Small, incremental releases; flat size and complexity</p><p>Over half of packages with breaking changes have no tests; sensitive calls are concentrated in a few packages</p>
+<h3>Evolvability</h3><p>More standard version numbers; quick response to CRAN policy</p><p>More dependencies, fewer version bounds, breaking changes missing from changelogs</p></div>
+
+<div class="rec"><h3>Five recommendations</h3><p>The authors discussed the results with members of R Core, the CRAN team, developers at Posit and the useR! audience, and used some of their feedback in this list. Most of these changes could be made with checks that CRAN already has.</p>
+<ol><li><b>Warn about unconstrained dependencies at submission.</b> This could be a check note or a flag in the package index. Authors wouldn’t have to pin versions or use semantic versioning. Anyone who needs a reproducible analysis should still lock every dependency. <span>For CRAN, <a href="https://arxiv.org/html/2612.45205v1#S5.SS1.p3">V-A</a></span></li>
+<li><b>Pair policy with a check note for reproducibility and security.</b> This worked for <code><span>:</span><span>:</span><span>:</span></code>. The same approach could be used to discourage unguarded security-sensitive calls in widely used packages. <span>For R Core, <a href="https://arxiv.org/html/2612.45205v1#S5.SS1.p5">V-A</a></span></li>
+<li><b>Ask the most downloaded packages for a second contact, and flag breaking releases that have no tests.</b> Removed or changed exports could also be reported in reverse dependency checks. <span>For CRAN, <a href="https://arxiv.org/html/2612.45205v1#S5.SS2.p2">V-B</a></span></li>
+<li><b>Show transitive and reverse dependency counts in the package index.</b> People could then see how many packages a problem might affect. <span>For CRAN, <a href="https://arxiv.org/html/2612.45205v1#S5.SS2.SSSx4.p2">V-B</a></span></li>
+<li><b>Flag unconstrained dependencies, require a minimal test file, and publish breaking-change statistics.</b> None of these needs central human review. <span>For any package registry, <a href="https://arxiv.org/html/2612.45205v1#S5.SS3.p4">V-C</a></span></li></ol></div>
+
+<div class="beat"><div><h3>How CRAN differs from other ecosystems</h3><p>CRAN combines human review with strict archiving. On npm, PyPI and many others, packages are published without human review. The authors called this “a different model of control and trust”.</p><p>A person looks at new and failing submissions, but the authors didn’t describe what reviewers check or measure how thorough they are. They argued that human review makes it harder to publish an overtly malicious package. They also noted that reviewers are usually not security specialists, and that established packages tend to get a lighter review.</p><p>Two of the main weaknesses aren’t specific to R. Researchers have also found undisclosed breaking changes in Maven and elsewhere, and reliance on a few developers or companies in Rust and OpenStack. <a href="https://arxiv.org/html/2612.45205v1#S5.SS3">V-C</a></p></div>
+<div><h3>Limits of the study</h3><p class="limh">Discussed by the authors</p><ul class="lim"><li>R is a very dynamic language and some calls can’t be found with static analysis, so call-graph, language-feature and uncalled-function figures are conservative.</li><li>The authors compiled the lists of security-sensitive and deprecated functions by hand, so those figures are lower bounds.</li><li>Downloads came from one mirror (RStudio’s), so they approximate adoption.</li><li>“all reported trends reflect correlation rather than causation”</li><li>Only CRAN was covered. The findings probably don’t apply to GitHub-only packages, npm or PyPI.</li></ul><p class="src"><a href="https://arxiv.org/html/2612.45205v1#S5.SS4">V-D, Threats to validity</a></p><p class="limh" style="margin-top:32px">Not discussed as limits in the paper</p><ul class="lim"><li>Human review is presented as a strength of CRAN, but there is no description of what reviewers check and no measure of how thorough they are. The benefits were argued, not tested.</li><li>There is no data on how many submissions are rejected, or why. The authors mentioned rejections only to explain that the review workload is higher than their counts.</li><li>The authors didn’t report how many packages are archived each year, or for what kinds of code quality issues. They mentioned the archiving policy, and marked archived packages in one chart (<a href="https://arxiv.org/html/2612.45205v1#S4.F4">Fig. 4</a>).</li></ul></div></div>
+
+<div class="prior"><h3>What was known, and what is new</h3><table class="stackt"><thead><tr><th>Topic</th><th>Confirms earlier work</th><th>New here</th><th>Revises or adds context</th></tr></thead><tbody>
+<tr><td>Growth and size</td><td>Continued growth, stable median size, similar share of packages updated</td><td>Linear growth since 2016; stable semantic complexity</td><td>Individual packages do grow; new R releases don’t force regular updates</td></tr>
+<tr><td>Dependencies</td><td>Growing dependency counts</td><td>Trends in SemVer and bounds; break rates in minor and patch releases</td><td>Similar non-major breaks known from Go and Maven</td></tr>
+<tr><td>Maintenance</td><td>None listed</td><td>Detected against reported breaks; untested breaks; uncalled functions</td><td>Earlier findings on test quality and style</td></tr>
+<tr><td>Language</td><td>None listed</td><td>Feature adoption since R 1.0; effect of CRAN policy</td><td>Set beside feature adoption in Java and deprecation on PyPI</td></tr>
+<tr><td>Call graphs</td><td>Share of packages using <code>eval</code></td><td>Call-graph hubs; trend in sensitive calls</td><td>Hubs also known from npm and Ruby</td></tr>
+<tr><td>Community</td><td>Small core; most maintain one package</td><td>Download-weighted truck factor; Posit’s share</td><td>Comparable concentration in Rust and OpenStack</td></tr></tbody></table><p class="note">Condensed from <a href="https://arxiv.org/html/2612.45205v1#S5.T1">Table I</a>.</p></div>
+</div></section>
+
+
+<section class="ch" id="recall"><div class="in">
+<h2>What do you remember?</h2>
+<p class="lead">Answer each one in your head before you open it.</p>
+<div class="cards">
+<details><summary>Why can CRAN be “stable” without being “healthy”?</summary><p>“Stable” means that median size, complexity and feature use change slowly. “Healthy” means that people can keep getting reliable, maintained software from CRAN, and can find it. There can be more dependencies, unannounced breaking changes and too few maintainers even when the medians are flat.</p></details>
+<details><summary>Which two trends together make silent breakage more likely?</summary><p>Packages have more dependencies, and a smaller share of those dependencies have version bounds.</p></details>
+<details><summary>How far apart are breaking changes and reports of them?</summary><p>The researchers found a breaking change in 29.6% of updates. Package authors reported one in only 3.6% of releases, so there are more than eight times as many as reported.</p></details>
+<details><summary>What happened when CRAN discouraged <code><span>:</span><span>:</span><span>:</span></code>?</summary><p>Authors across the ecosystem stopped using it within a couple of years. The authors of the paper suggested pairing other policies with a check note in the same way.</p></details>
+<details><summary>Why does the number 14 matter?</summary><p>It is the fewest maintainers whose packages make up half of all CRAN downloads. The authors suggested asking maintainers of the most downloaded packages to name a second contact.</p></details>
+<details><summary>What would you change in your own package?</summary><p>Based on the findings, we’d suggest four habits: set lower bounds on dependencies, mention signature changes in NEWS, add a test for each change, and name someone who could step in for you. This list is ours. The authors’ recommendations were mainly for CRAN, R Core and registry operators.</p></details>
+</div></div></section>
+
+</div>
+<footer><div class="in"><p>Adapted from Sihler, Gerstl, Schöller, Schubert, Hermann and Tichy, <a href="https://arxiv.org/html/2612.45205v1"><i>Mostly Stable: On the Health and Evolution of the 28 Year Old R Ecosystem</i></a>, arXiv:2612.45205v1, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The text here is condensed and the figures are redrawn. This is an independent guide, not made or endorsed by the authors.</p>
+<p>Words in quotation marks and italic pull quotes are the authors’ own. Values in charts over time were recovered from the paper’s vector figures and may differ slightly from the underlying data. Where a chart and the printed text disagree a little, the text on this page uses the printed number.</p>
+<p class="rg-footer-credit">Written with assistance from Claude Opus 5.5.</p>
+</div></footer>
+</div>
+
+
+
+
+
+
+
+
+
