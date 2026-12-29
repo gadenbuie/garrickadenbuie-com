@@ -35,6 +35,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/blog/mostly-stable-cran-readers-guide/index.html",
       "/blog/llm-work-summary/index.html",
       "/blog/shiny-new-bslib-snippet/index.html",
       "/blog/quarto-now/index.html",
@@ -172,6 +173,7 @@
   {
     "listing": "/blog/index.html",
     "items": [
+      "/blog/mostly-stable-cran-readers-guide/index.html",
       "/blog/llm-work-summary/index.html",
       "/blog/shiny-new-bslib-snippet/index.html",
       "/blog/quarto-now/index.html",
