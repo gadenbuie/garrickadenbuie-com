@@ -100,3 +100,11 @@
                 animate-svg-fill-1 0.7s cubic-bezier(0.47, 0, 0.745, 0.715) 1.2s both;
   }
 }
+
+/* Use the standard Open Graph aspect ratio for listing card thumbnails */
+.quarto-grid-item p.card-img-top > img.thumbnail-image {
+  height: auto !important;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+  object-position: center;
+}
